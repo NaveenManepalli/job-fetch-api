@@ -1,0 +1,101 @@
+[
+  {
+    "key": "greenhouse",
+    "label": "Greenhouse",
+    "priority": 1,
+    "kind": "company_board",
+    "access": "public_api",
+    "access_note": "Public Job Board API, made for showing a company's jobs elsewhere.",
+    "enabled": true
+  },
+  {
+    "key": "ashby",
+    "label": "Ashby",
+    "priority": 1,
+    "kind": "company_board",
+    "access": "public_api",
+    "access_note": "Public Job Posting API.",
+    "enabled": true
+  },
+  {
+    "key": "lever",
+    "label": "Lever",
+    "priority": 1,
+    "kind": "company_board",
+    "access": "public_api",
+    "access_note": "Public Postings API.",
+    "enabled": true
+  },
+  {
+    "key": "workable",
+    "label": "Workable",
+    "priority": 1,
+    "kind": "company_board",
+    "access": "public_api",
+    "access_note": "The public job list Workable documents for a company's own website. Its robots.txt allows it.",
+    "enabled": true
+  },
+  {
+    "key": "career_pages",
+    "label": "Company career pages",
+    "priority": 1,
+    "kind": "career_page",
+    "access": "public_page",
+    "access_note": "Structured job data that companies publish for search engines. Only pages the site's robots.txt allows are read, slowly. Off at first: read a site's terms of use before you turn this on.",
+    "enabled": false
+  },
+  {
+    "key": "wellfound",
+    "label": "Wellfound",
+    "priority": 2,
+    "kind": "job_board",
+    "access": "unchecked",
+    "access_note": "Built only if automated access is permitted.",
+    "enabled": false
+  },
+  {
+    "key": "ycombinator",
+    "label": "Y Combinator",
+    "priority": 2,
+    "kind": "job_board",
+    "access": "not_permitted",
+    "access_note": "Its terms of use forbid robots, scraping and data mining (read on 26 December 2026). YC companies come from Wikidata and from lists you add yourself.",
+    "enabled": false
+  },
+  {
+    "key": "weworkremotely",
+    "label": "We Work Remotely",
+    "priority": 2,
+    "kind": "job_board",
+    "access": "unchecked",
+    "access_note": "Built only if automated access is permitted.",
+    "enabled": false
+  },
+  {
+    "key": "remoteok",
+    "label": "Remote OK",
+    "priority": 2,
+    "kind": "job_board",
+    "access": "unchecked",
+    "access_note": "Built only if automated access is permitted.",
+    "enabled": false
+  },
+  {
+    "key": "naukri",
+    "label": "Naukri",
+    "priority": 3,
+    "kind": "job_board",
+    "access": "unchecked",
+    "access_note": "Built only if automated access is permitted.",
+    "enabled": false
+  },
+  {
+    "key": "foundit",
+    "label": "Foundit",
+    "priority": 3,
+    "kind": "job_board",
+    "access": "unchecked",
+    "access_note": "Built only if automated access is permitted.",
+    "enabled": false
+  }
+]

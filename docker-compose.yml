@@ -1,0 +1,14 @@
+services:
+  job-fetch:
+    build: .
+    init: true
+    environment:
+      JOBFETCH_API_KEY: ${JOBFETCH_API_KEY:?set it in .env, 16 characters or more}
+    ports:
+      - "127.0.0.1:8001:8001" # this computer only
+    volumes:
+      - job-fetch-data:/srv/data
+    restart: unless-stopped
+
+volumes:
+  job-fetch-data:

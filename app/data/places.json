@@ -1,0 +1,6 @@
+{
+  "IN": {
+    "names": ["india", "ind"],
+    "cities": ["bengaluru", "bangalore", "gurugram", "gurgaon", "mumbai", "bombay", "chennai", "madras", "delhi", "new delhi", "kolkata", "calcutta", "kochi", "cochin", "mysuru", "mysore", "mangaluru", "mangalore", "thiruvananthapuram", "trivandrum", "vadodara", "baroda", "visakhapatnam", "vizag", "hyderabad", "pune", "noida", "ahmedabad", "jaipur", "indore", "coimbatore", "chandigarh", "mohali", "nagpur", "thane", "faridabad", "bhubaneswar", "lucknow", "surat", "bhopal", "madurai", "vijayawada"]
+  }
+}
